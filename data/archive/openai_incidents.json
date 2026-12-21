@@ -502,5 +502,49 @@
  "https://status.openai.com//incidents/01M9RNR3B60NGC52DM88NQ673R": {
   "first_seen": "2026-12-14T17:27:34+00:00",
   "title": "Elevated error rates in ChatGPT, Codex"
+ },
+ "https://status.openai.com//incidents/01M9VARJQ2DT0ARA9MM5PCSP4H": {
+  "first_seen": "2026-12-14T22:09:51+00:00",
+  "title": "Elevated error rates for GPT-5.4 Scale Tier API requests in the US region"
+ },
+ "https://status.openai.com//incidents/01M9VE1PE09RNXST33PT0ZTXPT": {
+  "first_seen": "2026-12-16T05:50:02+00:00",
+  "title": "Delays opening and sharing files in ChatGPT"
+ },
+ "https://status.openai.com//incidents/01M9VJT5YX934SDTK57YZT3N62": {
+  "first_seen": "2026-12-15T01:43:59+00:00",
+  "title": "Elevated error rates across ChatGPT, Codex"
+ },
+ "https://status.openai.com//incidents/01M9WHGEF3X6GW7EP189WBZ7A3": {
+  "first_seen": "2026-12-15T13:48:25+00:00",
+  "title": "Elevated errors with Responses API background mode"
+ },
+ "https://status.openai.com//incidents/01M9XP3AVEKE64AMNNWTR9T4TC": {
+  "first_seen": "2026-12-16T06:57:32+00:00",
+  "title": "Some private plugin skills may not load in ChatGPT"
+ },
+ "https://status.openai.com//incidents/01MA2FKGW2GF5JCKBP5WPB5PNC": {
+  "first_seen": "2026-12-17T18:25:41+00:00",
+  "title": "Elevated errors with ChatGPT conversations"
+ },
+ "https://status.openai.com//incidents/01MA37A2APHTRAC9CNQQN6MNJP": {
+  "first_seen": "2026-12-18T11:08:05+00:00",
+  "title": "Issue creating new support requests"
+ },
+ "https://status.openai.com//incidents/01MA3JF2R6SXKN7GE5E1319J6Q": {
+  "first_seen": "2026-12-18T03:28:23+00:00",
+  "title": "Elevated errors with ChatGPT Work conversations"
+ },
+ "https://status.openai.com//incidents/01MA4ZBEKATQ731FN6HPE08YQ9": {
+  "first_seen": "2026-12-18T20:38:12+00:00",
+  "title": "Elevated errors across ChatGPT plans (Plus, Pro, Business, Team)"
+ },
+ "https://status.openai.com//incidents/01MA5BNV2RZZF6BR4WXDGV5ECD": {
+  "first_seen": "2026-12-18T20:47:26+00:00",
+  "title": "Issues with Codex reviews, ChatGPT Automations, and API webhooks"
+ },
+ "https://status.openai.com//incidents/01MA8FJX2WRMQ34T4AB3ATABZZ": {
+  "first_seen": "2026-12-20T03:45:50+00:00",
+  "title": "Elevated errors and latency across several APIs"
  }
 }
